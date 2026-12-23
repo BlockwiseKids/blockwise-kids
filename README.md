@@ -6,7 +6,7 @@ This page holds the free Minecraft add-on for each video, so children can try th
 
 ## EP01 — 2 + 5 = 7
 
-**[Download Blockwise-Kids-1.0.24.mcaddon](downloads/Blockwise-Kids-1.0.24.mcaddon)**
+**[Download Blockwise-Kids-EP01.mcaddon](downloads/Blockwise-Kids-EP01.mcaddon)**
 
 In this episode, children count 2 blue blocks and 5 yellow blocks, stack them into a tower of 7, and reveal the answer in a big formula wall: **2 + 5 = 7**.
 
