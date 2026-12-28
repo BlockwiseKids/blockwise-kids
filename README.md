@@ -28,6 +28,18 @@ In this episode, children count 2 blue blocks and 5 yellow blocks, stack them in
 
 To play again, stand in the same spot facing north and type `/function ep01` again.
 
+## How to install (Android)
+
+1. Download the `.mcaddon` file above.
+2. Open your phone's **Settings** app, tap **Storage**, then **Explore** (or **Documents**).
+3. Go to the **Download** folder and tap the `.mcaddon` file.
+4. Choose **Minecraft** to open it, and wait for "Successfully imported".
+5. Create a new world: **Creative** mode, **Flat** world type, and turn **cheats on**.
+6. In the world settings, activate the pack under both **Behavior Packs** and **Resource Packs**.
+7. Enter the world, stand still, face **north**, and type the episode command in chat (for EP01: `/function ep01`).
+
+If Minecraft does not appear when opening the file from Downloads, open it through **Settings > Storage** instead.
+
 ## Good to know
 
 - The add-on is free. No extra account is needed beyond Minecraft itself.
